@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "stulvisual",
+  "version": "${version}",
+  "name": "Стул Визуал",
+  "description": "Клиентские визуалы: растяг экрана, плавный HUD и кастомное меню для Minecraft 1.21.4 Fabric.",
+  "authors": [
+    "Стул Визуал"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.yourname.visuals.VisualsMod"
+    ]
+  },
+  "mixins": [
+    "stulvisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
